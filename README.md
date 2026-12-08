@@ -49,26 +49,24 @@ Prompt:
 Act as a personal productivity assistant. Help me organize my
 daily tasks, prepare schedules, suggest wellness tips, and
 answer general questions.
-Purpose: To generate basic responses for everyday productivity tasks.
 ```
+Purpose: To generate basic responses for everyday productivity tasks.
+
 
 2. Intermediate Prompt
 Prompt:
-
-
-text
+```
 Act as a productivity assistant for a college student.
 Organize my tasks according to priority and deadlines.
 Prepare a daily study timetable, identify pending assignments,
 and suggest simple wellness tips. Present the results using
 headings and tables.
+```
 Purpose: To obtain structured and organized responses.
 
 3. Advanced Prompt
 Prompt:
-
-
-text
+```
 You are an intelligent personal productivity assistant designed
 for a college student. Help me manage academic assignments,
 programming practice, examination preparation, daily activities,
@@ -85,37 +83,41 @@ productivity. Use clear language and structured tables.
 
 Do not claim that reminders or notifications have been activated
 unless an actual reminder feature is available.
+```
 Purpose: To generate personalized, context-aware, and practical responses.
 
 # EXPECTED OUTPUT
 
 The personal productivity assistant should provide the following features:
 
-Daily task management.
-Study timetable generation.
-Assignment deadline planning.
-Wellness tips generation.
-Personalized recommendations.
-General query answering.
-Daily task summaries.
+1. Daily task management.
+2. Study timetable generation.
+3. Assignment deadline planning.
+4. Wellness tips generation.
+5. Personalized recommendations.
+6. General query answering.
+7. Daily task summaries.
 
 # OUTPUT 1: DAILY TASK MANAGEMENT
 
 Prompt:
 
 
-text
+```
 Organize my daily tasks by priority. I need to study Java,
 complete my assignment, revise DBMS, and prepare for tomorrow's
 examination.
+```
 Output:
 
 
-S.No.	Task	Priority	Status
-1	Prepare for tomorrow's examination	High	Pending
-2	Complete the assignment	High	Pending
-3	Revise DBMS concepts	High	Pending
-4	Practice Java programming	Medium	Pending
+| S.No. | Task | Priority | Status |
+|---|---|---|---|
+| 1 | Prepare for tomorrow's examination | High | Pending |
+| 2 | Complete the assignment | High | Pending |
+| 3 | Revise DBMS concepts | High | Pending |
+| 4 | Practice Java programming | Medium | Pending |
+
 Observation:
 
 The assistant organizes tasks according to their importance and helps the user identify activities that should be completed first.
@@ -124,20 +126,21 @@ The assistant organizes tasks according to their importance and helps the user i
 
 Prompt:
 
-
-text
+```
 Prepare a study timetable from 6:00 PM to 9:00 PM for Java,
 Python, and DBMS. Include short breaks.
+```
 Output:
 
+| Time | Activity |
+|---|---|
+| 6:00 PM – 6:45 PM | Java programming practice |
+| 6:45 PM – 6:55 PM | Short break |
+| 6:55 PM – 7:40 PM | Python programming |
+| 7:40 PM – 7:50 PM | Short break |
+| 7:50 PM – 8:30 PM | DBMS revision |
+| 8:30 PM – 9:00 PM | Practice questions and revision |
 
-Time	Activity
-6:00 PM – 6:45 PM	Java programming practice
-6:45 PM – 6:55 PM	Short break
-6:55 PM – 7:40 PM	Python programming
-7:40 PM – 7:50 PM	Short break
-7:50 PM – 8:30 PM	DBMS revision
-8:30 PM – 9:00 PM	Practice questions and revision
 Observation:
 
 The assistant creates a structured timetable that balances study sessions and breaks.
@@ -145,20 +148,20 @@ The assistant creates a structured timetable that balances study sessions and br
 # OUTPUT 3: ASSIGNMENT DEADLINE PLANNING
 
 Prompt:
-
-
-text
+```
 I have a programming assignment due tomorrow.
 Divide the work into simple steps and prioritize the activities.
+```
 Output:
 
-Read and understand the assignment requirements.
-Design the algorithm and write the program.
-Execute the program using sample inputs.
-Identify and correct errors.
-Verify the final output.
-Prepare the assignment report.
-Review the work and submit it before the deadline.
+1.Read and understand the assignment requirements.
+2.Design the algorithm and write the program.
+3.Execute the program using sample inputs.
+4.Identify and correct errors.
+5.Verify the final output.
+6.Prepare the assignment report.
+7.Review the work and submit it before the deadline.
+
 Priority: High
 
 Status: Pending
@@ -170,20 +173,20 @@ The assistant divides a large task into smaller steps, making the work easier to
 # OUTPUT 4: WELLNESS TIPS GENERATION
 
 Prompt:
-
-
-text
+```
 Suggest simple wellness tips for a college student who
 studies for several hours every day.
+```
 Output:
 
-Drink sufficient water throughout the day.
-Take short breaks between study sessions.
-Stretch or walk regularly.
-Maintain a consistent sleep schedule.
-Eat balanced meals.
-Avoid prolonged screen time without breaks.
-Balance academic activities with relaxation.
+1.Drink sufficient water throughout the day.
+2.Take short breaks between study sessions.
+3.Stretch or walk regularly.
+4.Maintain a consistent sleep schedule.
+5.Eat balanced meals.
+6.Avoid prolonged screen time without breaks.
+7.Balance academic activities with relaxation.
+
 Observation:
 
 The assistant provides simple wellness suggestions that can support a healthy study routine.
@@ -191,27 +194,29 @@ The assistant provides simple wellness suggestions that can support a healthy st
 # OUTPUT 5: PERSONALIZED PRODUCTIVITY ASSISTANT
 
 Prompt:
-
-
-text
+```
 Act as my personal productivity assistant.
 I prefer simple explanations and practical schedules.
 Help me plan my daily activities and summarize my pending tasks.
+```
 Output:
 
 Daily Productivity Plan
 
-Time	Activity	Priority
-Morning	Attend college and note important topics	High
-Afternoon	Review class notes	Medium
-Evening	Practice programming	High
-Evening	Complete academic assignments	High
-Night	Revise important concepts	Medium
-Daily Summary
-Main goal: Complete important academic activities.
-Priority tasks: Programming practice and assignment completion.
-Pending tasks: Review unfinished activities at the end of the day.
-Improvement suggestion: Complete high-priority tasks first and avoid unnecessary distractions.
+| Time | Activity | Priority |
+|---|---|---|
+| Morning | Attend college and note important topics | High |
+| Afternoon | Review class notes | Medium |
+| Evening | Practice programming | High |
+| Evening | Complete academic assignments | High |
+| Night | Revise important concepts | Medium |
+
+# Daily Summary
+1.Main goal: Complete important academic activities.
+2.Priority tasks: Programming practice and assignment completion.
+3.Pending tasks: Review unfinished activities at the end of the day.
+4.Improvement suggestion: Complete high-priority tasks first and avoid unnecessary distractions.
+
 Observation:
 
 The assistant generates a practical daily plan and provides a summary based on the user's stated preferences.
