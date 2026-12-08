@@ -45,12 +45,12 @@ In this experiment, a personal productivity assistant is designed to help colleg
 1. Basic Prompt
 Prompt:
 
-
-text
+```
 Act as a personal productivity assistant. Help me organize my
 daily tasks, prepare schedules, suggest wellness tips, and
 answer general questions.
 Purpose: To generate basic responses for everyday productivity tasks.
+```
 
 2. Intermediate Prompt
 Prompt:
